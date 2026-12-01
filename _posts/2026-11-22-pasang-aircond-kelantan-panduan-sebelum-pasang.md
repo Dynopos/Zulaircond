@@ -75,6 +75,6 @@ Bila menghubungi juruteknik, sediakan:
 
 ## Pasang aircond di Kelantan & Besut
 
-Zul Air Cond & Electrical menyediakan [pemasangan aircond](/#servis), termasuk unit dalam, unit luar, piping dan pendawaian bekalan, untuk rumah dan premis di seluruh Kelantan dan Besut, Terengganu. Hantar maklumat di atas melalui WhatsApp untuk sebut harga.
+Zul Air Cond & Electrical menyediakan [pemasangan aircond](/#servis), termasuk unit dalam, unit luar, piping dan pendawaian bekalan, untuk rumah dan premis di seluruh Kelantan dan Besut, Terengganu. Sebagai rujukan, upah pasang 1 unit aircond split wall 1HP ialah RM250, dan bekal & pasang aircond Acson inverter 1.5HP ialah RM1,800. Lihat [senarai harga penuh](/#harga), kemudian hantar maklumat di atas melalui WhatsApp untuk sebut harga.
 
 Selepas dipasang, jangan lupa jadualkan servis berkala. Baca [berapa kerap aircond perlu dicuci](/blog/servis-aircond-kelantan-berapa-kerap-perlu-cuci/).

@@ -741,3 +741,33 @@ em{font-style:normal}
 
 /* Tersembunyi secara visual, kekal untuk pembaca skrin & SEO */
 .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* =========================================================
+   SENARAI HARGA
+   ========================================================= */
+.harga{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+.hcard{display:flex;flex-direction:column;gap:6px;padding:22px 20px;border-radius:var(--r-lg);border:1px solid var(--line);background:var(--g-card);box-shadow:var(--shadow);min-width:0}
+.hcard h3{font-size:24px;margin:6px 0 8px}
+.hcard--aircond{border-color:var(--line-gold);background:radial-gradient(ellipse at 100% 0%,rgba(143,220,255,.14),transparent 55%),var(--g-card)}
+.hcard--cta{justify-content:center;border-color:var(--line-gold);background:radial-gradient(ellipse at 100% 0%,rgba(212,173,95,.18),transparent 60%),linear-gradient(140deg,#10294a,#071a33)}
+.hcard--cta p{margin:0;color:var(--silver);font-size:14px;line-height:1.55}
+.hcard--cta .hero__actions{margin-top:12px}
+.hl{width:100%;border-collapse:collapse;font-size:14px}
+.hl th,.hl td{padding:10px 0;border-bottom:1px solid var(--line);vertical-align:baseline}
+.hl tr:last-child th,.hl tr:last-child td{border-bottom:0}
+.hl th{font-weight:600;color:var(--silver-hi);text-align:left;padding-right:14px;overflow-wrap:break-word}
+.hl td{text-align:right;white-space:nowrap;font:800 17px/1.2 var(--f-head);background:var(--g-gold);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hl td small{display:block;font:600 11px/1.2 var(--f-body);color:var(--muted);-webkit-text-fill-color:var(--muted)}
+.hl tbody tr{transition:background .25s}
+.hl tbody tr:hover{background:rgba(212,173,95,.06)}
+@media (min-width:900px){
+  .harga{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"a w" "u w" "b c";align-items:start}
+  .hcard--aircond{grid-area:a}.hcard--upah{grid-area:u}.hcard--wiring{grid-area:w;align-self:stretch}.hcard--bekal{grid-area:b}.hcard--cta{grid-area:c;align-self:stretch}
+  .hcard{padding:26px 28px}
+}
+
+/* Harga "Dari RM__" pada kad servis */
+.price--from{flex-wrap:wrap;gap:2px 5px}
+.price__from{font:700 12px/1 var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 2px 0 0!important}
+.price--from strong{font-size:36px}
+.price--from > span:last-child{flex-basis:100%;margin:2px 0 0}
