@@ -771,3 +771,6 @@ em{font-style:normal}
 .price__from{font:700 12px/1 var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 2px 0 0!important}
 .price--from strong{font-size:36px}
 .price--from > span:last-child{flex-basis:100%;margin:2px 0 0}
+.hlegend{list-style:none;margin:-8px 0 18px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.hlegend li{padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:rgba(5,16,32,.45);font-size:12.5px;color:var(--silver)}
+.hlegend b{color:var(--gold-hi)}

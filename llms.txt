@@ -26,7 +26,7 @@ permalink: /llms.txt
 - Aircond Acson inverter 1.5HP (bekal & pasang): RM1,800
 - Aircond 2HP wall (bekal & pasang): RM3,200
 - Water pump Acson (bekal & pasang): RM390
-- Aircond Acson ceiling exposed R32 (bekal): RM3,400
+- Aircond Acson ceiling exposed R32 (bekal & pasang): RM3,400
 
 ### Upah Pasang
 - Pasang 1 unit aircond split wall 1HP: RM250
@@ -55,10 +55,10 @@ permalink: /llms.txt
 - Kabel 7 core 2.5mm (bekal & pasang): RM52 / meter
 - Kabel 4 core 2.5mm (bekal & pasang): RM31.50 / meter
 - Lampu LED panjang (bekal & pasang): RM35
-- Bekal & tukar wayar submain 25mm: RM144
-- Water heater (bekal): RM630
+- Bekal & tukar wayar submain 25mm: RM144 / meter
+- Water heater (bekal & pasang): RM630
 
-Harga akhir bergantung pada keadaan tapak; sahkan melalui WhatsApp.
+Bekal = harga barang termasuk pasang. Upah pasang = upah sahaja (barang disediakan pelanggan). Wayar & kabel dikira per meter. Harga akhir bergantung pada keadaan tapak; sahkan melalui WhatsApp.
 
 ## Servis
 - Servis & Cuci Aircond: Cuci unit dalam dan unit luar supaya aircond kembali sejuk, senyap dan tidak berbau.
