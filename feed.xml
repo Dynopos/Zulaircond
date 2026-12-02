@@ -4,7 +4,7 @@ permalink: /feed.xml
 ---
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ms-MY">
-  <title>Blog Zul Air Cond &amp; Electrical: Servis &amp; Baiki Aircond Kelantan</title>
+  <title>Blog Aircond Kelantan: Zul Air Cond &amp; Electrical</title>
   <subtitle>Tips servis aircond Kelantan, baiki aircond dan kerja elektrik di seluruh Kelantan &amp; Besut.</subtitle>
   <link href="{{ site.url }}/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="{{ site.url }}/blog/" rel="alternate" type="text/html"/>

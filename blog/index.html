@@ -1,14 +1,14 @@
 ---
 layout: asas
-title: "Blog Servis Aircond Kelantan & Baiki Aircond"
-seo_title: "Blog Servis Aircond Kelantan & Baiki Aircond | Zul Aircond"
-description: "Tips servis aircond Kelantan, baiki aircond dan keselamatan elektrik untuk rumah dan premis, daripada Zul Air Cond & Electrical."
+title: "Blog Aircond Kelantan: Tips Servis, Baiki & Pasang Aircond"
+seo_title: "Blog Aircond Kelantan: Tips Servis & Baiki | Zul Aircond"
+description: "Blog aircond Kelantan: tips servis aircond, baiki aircond, pasang aircond dan keselamatan elektrik untuk rumah dan premis di Kelantan & Besut."
 permalink: /blog/
 ---
 <section class="blog-hero wrap">
   <nav class="crumbs" aria-label="Laluan halaman"><a href="/">Utama</a><span aria-hidden="true">›</span><span aria-current="page">Blog</span></nav>
   <span class="eyebrow"><span class="dot"></span>Blog &amp; Tips</span>
-  <h1>Blog Servis Aircond Kelantan <em>&amp; Baiki Aircond</em></h1>
+  <h1>Blog Aircond Kelantan <em>Tips Servis &amp; Baiki</em></h1>
   <p class="sub">Panduan ringkas tentang penjagaan aircond, tanda aircond perlu dibaiki dan keselamatan elektrik untuk rumah, kedai dan pejabat di Kelantan &amp; Besut.</p>
 </section>
 
@@ -32,7 +32,7 @@ permalink: /blog/
 {
   "@context": "https://schema.org",
   "@graph": [
-    {"@type": "Blog", "@id": "https://zulaircond.my/blog/#blog", "name": "Blog Servis Aircond Kelantan & Baiki Aircond", "url": "https://zulaircond.my/blog/", "inLanguage": "ms-MY",
+    {"@type": "Blog", "@id": "https://zulaircond.my/blog/#blog", "name": "Blog Aircond Kelantan", "url": "https://zulaircond.my/blog/", "inLanguage": "ms-MY",
      "publisher": {"@id": "https://zulaircond.my/#perniagaan"},
      "blogPost": [{% for post in site.posts %}{"@type": "BlogPosting", "headline": {{ post.title | jsonify }}, "url": {{ site.url | append: post.url | jsonify }}, "datePublished": {{ post.date | date_to_xmlschema | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]},
     {"@type": "BreadcrumbList", "itemListElement": [
